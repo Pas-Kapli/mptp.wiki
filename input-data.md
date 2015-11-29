@@ -1,3 +1,5 @@
+# Input Data
+
 `--tree_file filename`
 
 The input file for `mptp` is a **binary rooted phylogenetic tree** in **newick format**. 
@@ -7,3 +9,5 @@ The inference of such a phylogenetic tree may be conducted with any Maximum Like
 If the input phylogenetic tree is not already rooted from the phylogenetic inference step root it in `mptp` by providing the `--outgroup` option (see corresponding wiki page) 
 
 example file
+
+## Pre-processing
