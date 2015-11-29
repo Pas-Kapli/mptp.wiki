@@ -1,4 +1,4 @@
-`--tree_file` 
+`--tree_file` filename.tre
 
 The input file for mPTP is a **binary rooted phylogenetic tree** in **newick format**. 
 
