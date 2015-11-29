@@ -1,3 +1,9 @@
 `--tree_file` 
 
-The input file for mPTP is a **binary phylogenetic tree** in **newick format**. The inference of such phylogenetic tree may be conducted with any Maximum Likelihood (RAxML, PhyML etc.) or Bayesian Inference (MrBayes, ExaBayes etc.) phylogenetic methods. Maximum Likelihood phylogenetic trees are always binary but Bayesian Inference methods result in a collection of trees that are summarized in one phylogenetic tree. To produce a binary tree in the latter case summarize the results under the option that forces all splits of a tree to be present (e.g "allcompat" in MrBayes, XXX in ExaBayes).
+The input file for mPTP is a **binary rooted phylogenetic tree** in **newick format**. 
+
+The inference of such a phylogenetic tree may be conducted with any Maximum Likelihood (RAxML, PhyML etc.) or Bayesian Inference (MrBayes, ExaBayes etc.) phylogenetic methods. Maximum Likelihood phylogenetic trees are always single binary phylogenetic trees that can be used immediately as input files in mPTP. Bayesian Inference methods result in a collection of trees that are post-analysis summarized in a single tree. To produce a binary tree in the latter case summarize the results under the option that forces all splits of the tree to be present (e.g "allcompat" in MrBayes, XXX in ExaBayes).
+
+If the input phylogenetic tree is not already rooted from the phylogenetic inference step root it in mPTP by providing the `--outgroup` option (see corresponding wiki page) 
+
+example file
