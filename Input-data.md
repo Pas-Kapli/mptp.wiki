@@ -1,5 +1,3 @@
-# Input Data
-
 `--tree_file filename`
 
 The input file for `mptp` is a **binary rooted phylogenetic tree** in **newick format**. 
