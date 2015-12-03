@@ -2,7 +2,7 @@ Welcome to the `mptp` wiki! You will find here more documentation material regar
 
 ## [Theoretical aspects of PTP](https://github.com/Pas-Kapli/mptp/wiki/theoretical-aspects-ptp)
 
-## [`mptp` command-line options referece](https://github.com/Pas-Kapli/mptp/wiki/command-line)
+## [`mptp` command-line options reference](https://github.com/Pas-Kapli/mptp/wiki/mptp-command-line-options-reference)
 
 ## Beginner's guide to `mptp`
 * [Input data](https://github.com/Pas-Kapli/mptp/wiki/input-data)
