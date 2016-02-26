@@ -10,3 +10,6 @@ More formally, we want to maximize the likelihood
 In the mPTP model, each species has its own lambda. This means that each species evolved with a different rate. In this case, we want to maximize the likelihood
 
 ![](https://raw.githubusercontent.com/xflouris/assets/master/mptp/images/likelihood/formula_mPTP.png)
+
+# Usage
+You can specify which model you want to be optimized by specifying either --single for the PTP model or --multi for the mPTP model. By default, --multi will be used.
