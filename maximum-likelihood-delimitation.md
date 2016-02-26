@@ -1,5 +1,11 @@
 Given a rooted binary tree *T=(V,E)*, we want to partition its tips into disjoint sets (called species). Since we apply the Phylogenetic Species Concept, we require that each species is a monophyletic subtree. We denote the set of edges in the tree belonging to the subtree of species *i* by *E<sub>i</sub>*. For each species, we assume that the branch lengths within the species follow an exponential distribution. We fit the between species edges, denoted by *E<sub>s</sub>*, to an exponential process as well. In both PTP and mPTP, we then want to find a delimitation that maximizes the likelihood of the partition of branch lengths.
 
+## Which Model should I use?
+The PTP model assumes that all species share the same rate of evolution. The mPTP (multiple Poisson-tree-processes) model is an improvement of the PTP model that assigns each species its own rate of coalescence. Empirically, we suggest you to use the newer mPTP method as it solves the problem of oversplitting into too many species (a problem that frequently occurs when using PTP) by applying multimodel comparison using the Akaike Information Criterion.
+
+
+However, there is one thing that you should not forget: Both the PTP and the mPTP model are very simple. Thus, please do not use these tools as the only way to delimit species. Both methods were developed to estimate biodiversity in different samples, i.e. for comparing the number of species between different datasets. If the split between different species happened very recently, there was no time for them to separate into different monophyletic clades yet.
+
 ## Single-rate Poisson tree process
 In the single-rate PTP model, all species share the same lambda. This means that every species evolved with the same rate.
 More formally, we want to maximize the likelihood
