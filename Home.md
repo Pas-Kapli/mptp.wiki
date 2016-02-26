@@ -16,6 +16,7 @@ Welcome to the `mptp` wiki! You will find here more documentation material regar
     * [Likelihood ratio test](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#model-comparison)
   * [Multi-rate Poisson tree processes](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#multi-rate-poisson-tree-processes)
     * [Multi-Model Comparison](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#multi-model-comparison)
+  * [Which Model should I use?](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#which-model-should-i-use)
   * [Usage](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#usage)
 * [Species delimitation using Markov-Chain Monte-Carlo](https://github.com/Pas-Kapli/mptp/wiki/Species-delimitation-using-Markov-Chain-Monte-Carlo)
   * [Overview of command-line parameters](https://github.com/Pas-Kapli/mptp/wiki/Species-delimitation-using-Markov-Chain-Monte-Carlo#overview-of-command-line-parameters)
