@@ -13,7 +13,7 @@ Welcome to the `mptp` wiki! You will find here more documentation material regar
     * [Estimation of minimum branch length](https://github.com/Pas-Kapli/mptp/wiki/input-data#estimation-of-minimum-branch-length)
 * [Maximum likelihood delimitation](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation)
   * [Single-rate Poisson tree process](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#single-rate-poisson-tree-process)
-    * [Model Comparison](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#model-comparison)
+    * [Likelihood ratio test](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#model-comparison)
   * [Multi-rate Poisson tree processes](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#multi-rate-poisson-tree-processes)
     * [Model Comparison](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#model-comparison)
   * [Likelihood ratio test](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#likelihood-ratio-test)
