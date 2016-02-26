@@ -44,7 +44,7 @@ Below is a complete list of all command-line options of `mptp`, grouped by categ
       Option           | Description
 -----------------------|----------------
 `--minbr REAL`         | Set minimum-branch length. All branch lengths smaller or equal to the specified, are ignored from the model. See the [Branch lengths](https://github.com/Pas-Kapli/mptp/wiki/branch-lengths) section for more information.
-`--mibr_auto FILENAME` | Auto-detect and print the minimum branch length given the alignment file (currently FASTA). See [Detecting the minimum branch length](https://github.com/Pas-Kapli/mptp/wiki/detecting-the-minimum-branch-length)
+`--minbr_auto FILENAME`| Auto-detect and print the minimum branch length given the alignment file (currently FASTA). See [Detecting the minimum branch length](https://github.com/Pas-Kapli/mptp/wiki/detecting-the-minimum-branch-length)
 `--outgroup TAXA`      | Specify a comma-separated list of taxon names that form the outgroup. In case of rooted trees, an outgroup is the [most recent common ancestor](https://en.wikipedia.org/wiki/Most_recent_common_ancestor) of the specified `TAXA` and is only relevant when specified together with a the `--outgroup_crop` option. In case of unrooted trees, the list `TAXA` must form all taxa from a complete subtree, and it is used to root the tree. See [Outgroups, cropping, rooting](https://github.com/Pas-Kapli/mptp/wiki/outgroups-cropping-rooting) for more information.
 `--outgroup_crop`      | Crops the outgroup specified by `--outgroup`.
 
