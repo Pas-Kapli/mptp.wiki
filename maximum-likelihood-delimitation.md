@@ -6,10 +6,16 @@ More formally, we want to maximize the likelihood
 
 ![](https://raw.githubusercontent.com/xflouris/assets/master/mptp/images/likelihood/formula_PTP.png)
 
+## Model comparison
+In single-rate PTP, we compare the maximum likelihood delimitation obtaining by our heuristic to the null model. The null model is a delimitation that groups all tips of the tree into one single species. We perform a p-value test in order to decide whether to keep the null model or reject the null model and use the maximum likelihood delimitation instead.
+
 # Multi-rate PTP
 In the mPTP model, each species has its own lambda. This means that each species evolved with a different rate. In this case, we want to maximize the likelihood
 
 ![](https://raw.githubusercontent.com/xflouris/assets/master/mptp/images/likelihood/formula_mPTP.png)
+
+## Model comparison
+Since multi-rate mPTP compares models with a different number of parameters (as there is a separate lambda for each species), we cannot use the p-value test in mPTP. Instead, we use the Akaike Information Criterion to decide which number of species fits best to the given data (the tree). This approach avoids oversplitting the taxa into too many species.
 
 # Usage
 You can specify which model you want to be optimized by specifying either `--single` for the PTP model or `--multi` for the mPTP model. By default, `--multi` will be used.
