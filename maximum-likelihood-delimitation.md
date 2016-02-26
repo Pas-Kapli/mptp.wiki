@@ -18,4 +18,4 @@ In the mPTP model, each species has its own lambda. This means that each species
 Since multi-rate mPTP compares models with a different number of parameters (as there is a separate lambda for each species), we cannot use the p-value test in mPTP. Instead, we use the Akaike Information Criterion to decide which number of species fits best to the given data (the tree). This approach avoids oversplitting the taxa into too many species.
 
 # Usage
-You can specify which model you want to be optimized by specifying either `--single` for the PTP model or `--multi` for the mPTP model. By default, `--multi` will be used.
+You can specify which model you want to be optimized by specifying either `--single` for the PTP model or `--multi` for the mPTP model. By default, `--multi` will be used. If you want to use the single-rate PTP model, you can specify the p-value that will be used by the `--pvalue` command line option.
