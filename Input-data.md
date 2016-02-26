@@ -9,3 +9,4 @@ If the input phylogenetic tree is not already rooted from the phylogenetic infer
 example file
 
 ## Pre-processing
+## Tree file and outgroup specification
