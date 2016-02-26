@@ -12,4 +12,4 @@ In the mPTP model, each species has its own lambda. This means that each species
 ![](https://raw.githubusercontent.com/xflouris/assets/master/mptp/images/likelihood/formula_mPTP.png)
 
 # Usage
-You can specify which model you want to be optimized by specifying either --single for the PTP model or --multi for the mPTP model. By default, --multi will be used.
+You can specify which model you want to be optimized by specifying either `--single` for the PTP model or `--multi` for the mPTP model. By default, --multi will be used.
