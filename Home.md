@@ -16,7 +16,7 @@ Welcome to the `mptp` wiki! You will find here more documentation material regar
   * [Multi-rate Poisson tree processes](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood#multi-rate-poisson-tree-processes)
   * [Likelihood ratio test](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood#likelihood-ratio-test)
     * [p-value specification](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood#p-value-specification)
-* [Bayesian delimitation](https://github.com/Pas-Kapli/mptp/wiki/bayesian-delimitation)
+* [Species delimitation using Markov-Chain Monte-Carlo](https://github.com/Pas-Kapli/mptp/wiki/bayesian-delimitation)
   * [Overview of command-line parameters](https://github.com/Pas-Kapli/mptp/wiki/bayesian-delimitation#overview-of-command-line-parameters)
   * [Output files](https://github.com/Pas-Kapli/mptp/wiki/bayesian-delimitation#output-files)
   * [Examples of convergence](https://github.com/Pas-Kapli/mptp/wiki/bayesian-delimitation#examples-of-convergence)
