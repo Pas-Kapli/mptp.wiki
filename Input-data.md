@@ -12,3 +12,4 @@ example file
 ## Tree file and outgroup specification
 ### Unique haplotypes
 ### Tree inference
+### Estimation of minimum branch length
