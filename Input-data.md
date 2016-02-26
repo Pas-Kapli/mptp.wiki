@@ -10,3 +10,4 @@ example file
 
 ## Pre-processing
 ## Tree file and outgroup specification
+### Unique haplotypes
