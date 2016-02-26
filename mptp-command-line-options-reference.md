@@ -30,7 +30,7 @@ Below is a complete list of all command-line options of `mptp`, grouped by categ
 ----------------------|----------------
 `--ml --multi INT`    | Maximum-likelihood PTP delimitation with multiple with-in species distributions. The required parameter indices the number of MCMC steps.
 `--ml --single INT`   | Maximum-likelihood PTP delimitation with a single with-in species distribution. The required parameter indices the number of MCMC steps.
-`--pvalue REAL`       | Set p-value for the Likelihood Ratio Test (LRT). (default: 0.001)
+`--pvalue <0..1>`     | Set p-value for the Likelihood Ratio Test (LRT). (default: 0.001)
 
 ## Species delimitation with support values
 
