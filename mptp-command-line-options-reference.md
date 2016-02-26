@@ -43,7 +43,7 @@ Below is a complete list of all command-line options of `mptp`, grouped by categ
 `--mcmc_sample INT`      | Sample only every `INT` MCMC step.
 `--mcmc_chains INT`      | Run multiple Bayesian chains.
 `--seed INT`             | Seed for the pseudo-random number generator. When used  with `--bayes_chains X`, then the seed is used to generate `X` seeds, one for each chain. The output files of each chain contain the corresponding seed in the file-names.
-`--mcmc_credible REAL`   | Credible interval.
+`--mcmc_credible <0..1>` | Credible interval.
 `--mcmc_startnull`       | Start each chain with the null model delimitation.
 `--mcmc_startml`         | Start each chain with the delimitation from the Maximum-Likelihood heuristic.
 `--mcmc_startrandom`     | Start each chain with a random delimitation.
