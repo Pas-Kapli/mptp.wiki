@@ -1,4 +1,6 @@
-`--tree_file filename`
+# Input tree 
+
+`--tree_file tree_filename`
 
 The input file for `mptp` is a **binary rooted phylogenetic tree** in **newick format**. 
 
@@ -8,8 +10,20 @@ If the input phylogenetic tree is not already rooted from the phylogenetic infer
 
 [example newick file](https://raw.githubusercontent.com/xflouris/assets/master/mptp/wiki/trees/RAxML_bestTree.Clubiona)
 
-## Pre-processing
-## Tree file and outgroup specification
-### Unique haplotypes
-### Tree inference
-### Estimation of minimum branch length
+# Estimation of minimum branch length
+
+`--minbr_auto` and `--minbr`
+
+During phylogenetic inference, the topology of the tree is forced to remain binary at all steps of the optimization in most common implementations. Therefore, very short non-zero branch lengths are enforced among identical sequences, to retain the binary shape of the tree. These branch lengths are significantly smaller than the remaining ones, and thus, it is probable that the method falsely classifies these two groups of branch lengths into speciation and coalescent processes, respectively. To avoid this type of error, prior to the delimitation inference you can automatically detect the correct minimum branch length threshold with the `--minbr_auto` option. For this step of the analysis, both, the phylogenetic tree, and the alignment are required. Subtrees exclusively comprising branch lengths smaller or equal to this threshold are subsequently ignored in the delimitation step.
+
+The command line for detecting the minimum branch length threshold, would be:
+
+`mptp --tree_file tree_filename  --minbr_auto fasta_filename --output_file output_filename `
+
+The minimum branch length threshold will be printed in the screen and it will also be stored in the output file. Subsequently you can specify this value for the delimitation step with the `--minbr switch`. For example:
+
+`mptp --tree_file RAxML_bestTree.Clubiona --output_file Clubiona_delimitation --ml --multi --minbr 0.0009330519`
+
+
+
+ 
