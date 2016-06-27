@@ -28,11 +28,18 @@ Writing all MCMC samples into file is unnecessary and may produce large svg plot
 $ mptp --tree_file tree_filename --output_file output_filename --mcmc 1000000 --multi --minbr 0.0009330519 --mcmc_sample 100
 ```
 
-To o assess convergence (see convergence), it is important to run at least two independent MCMC analyses. This can be done in one mptp execution with the command `--mcmc_chains` followed by the number of analysis you want to run. It is highly recommended to run at least two independent runs, as shown in the command example below.
+To assess convergence (see convergence), it is important to run at least two independent MCMC analyses. This can be done in one mptp execution with the command `--mcmc_chains` followed by the number of analysis you want to run. It is highly recommended to run at least two independent runs, as shown in the example below.
 
 ```bash
 $ mptp --tree_file tree_filename --output_file output_filename --mcmc 1000000 --multi --minbr 0.0009330519 --mcmc_sample 100 --mcmc_chains 2
 ```
+Another important point in assessing convergence is to use different starting delimitations. By default, the starting point for each MCMC run is a randomly generated delimitation (`--mcmc_startrandom`). However a user may choose to start from the ML delimitation scheme (`--mcmc_startml`) or the null model, which assumes that all branch lengths fit a single exponential distribution. 
+
+# Support values and credible intervals
+
+
+
+
 
 #Output Files
 
