@@ -21,7 +21,5 @@ Since multi-rate mPTP compares models with a different number of parameters (as 
 The PTP model assumes that all species share the same rate of evolution. The mPTP (multiple Poisson-tree-processes) model is an improvement of the PTP model that assigns each species its own rate of coalescence. Empirically, we suggest you to use the newer mPTP method as it solves the problem of oversplitting into too many species (a problem that frequently occurs when using PTP) by applying multimodel comparison using the Akaike Information Criterion.
 
 
-However, there is one thing that you should not forget: Both the PTP and the mPTP model are very simple. Thus, please do not use these tools as the only way to delimit species. Both methods were developed to estimate biodiversity in different samples, i.e. for comparing the number of species between different datasets. If the split between different species happened very recently, there was no time for them to separate into different monophyletic clades yet.
-
 ## Usage
 You can specify which model you want to be optimized by specifying either `--single` for the PTP model or `--multi` for the mPTP model. By default, `--multi` will be used. If you want to use the single-rate PTP model, you can specify the p-value that will be used by the `--pvalue` command line option.
