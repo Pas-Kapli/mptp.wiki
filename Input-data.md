@@ -6,7 +6,7 @@ The inference of a phylogenetic tree may be conducted with a Maximum Likelihood 
 
 If the input phylogenetic tree is not already rooted from the phylogenetic inference step root it in `mptp` by providing the `--outgroup` option (see corresponding wiki page) 
 
-example file
+[example newick file](https://raw.githubusercontent.com/xflouris/assets/master/mptp/wiki/trees/RAxML_bestTree.Clubiona)
 
 ## Pre-processing
 ## Tree file and outgroup specification
