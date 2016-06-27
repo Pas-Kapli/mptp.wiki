@@ -1,7 +1,6 @@
-#Usage
 We provide a Markov Chain Monte Carlo sampling method for assessing the confidence of the Maximum Likelihood delimitation scheme. The MCMC method is activated with the `--mcmc` switch followed by the number of MCMC steps and the switch for either the PTP model (`--single`) or the mPTP model (`--multi`). The user may define a number of additional parameters for the MCMC sampling as explained below.
 
-##Overview of Command-line Parameters
+#Overview of Command-line Parameters
 
 Parameter                   | Explanation
 --------------------------- | -----------------------------------------------------------------------------------
@@ -15,6 +14,7 @@ Parameter                   | Explanation
 `--mcmc_startrandom`        | Start each chain with a random delimitation.
 `--mcmc_startml`            | Start each chain with the delimitation obtained by the Maximum-likelihood heuristic.
 
+# Command line examples
 
 The following command-line would execute a single MCMC analysis with 1 million steps and the mPTP :
 
@@ -37,9 +37,27 @@ Another important point in assessing convergence is to use different starting de
 
 # Support values and credible intervals
 
+## Average Support Values (ASV)
 
+mPTP prints an _Average Support Value_ (ASV) for each chain. This is useful to assess the congruence of support values with the ML delimitation. Assume we have obtained the ML delimitation below (left tree) and using MCMC we obtain the support values for each node _u_ shown in the right tree. Note that, the symbol S on the ML tree nodes indicuates that the particular node belongs to the between-species splitting process, while C indicates the node is part of the within-species splitting process.
 
+![](https://raw.githubusercontent.com/xflouris/assets/master/mptp/images/asv/asv-trees.png)
 
+We compute the ASV using the following formula:
+
+![](https://raw.githubusercontent.com/xflouris/assets/master/mptp/images/asv/asv.png)
+
+where
+
+![](https://raw.githubusercontent.com/xflouris/assets/master/mptp/images/asv/phi.png)
+
+The resulting ASV for our particular example is
+
+![](https://raw.githubusercontent.com/xflouris/assets/master/mptp/images/asv/result.png)
+
+indicating that there is a 86.4% congruence between the support values and the point-estimate.
+
+## Average Standard Deviation of Delmitation Support Values (ASDDSV)
 
 #Output Files
 
