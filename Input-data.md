@@ -18,7 +18,7 @@ During phylogenetic inference, the topology of the tree is forced to remain bina
 
 The command line for detecting the minimum branch length threshold, would be:
 
-`mptp --tree_file tree_filename  --minbr_auto fasta_filename --output_file output_filename `
+`mptp --tree_file tree_filename  --minbr_auto fasta_filename --output_file output_filename`
 
 The minimum branch length threshold will be printed in the screen and it will also be stored in the output file. Subsequently you can specify this value for the delimitation step with the `--minbr switch`. For example:
 
