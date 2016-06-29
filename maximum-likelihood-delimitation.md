@@ -1,25 +1,23 @@
-Given a rooted binary tree *T=(V,E)*, we want to partition its tips into disjoint sets (called species). Since we apply the Phylogenetic Species Concept, we require that each species is a monophyletic subtree. We denote the set of edges in the tree belonging to the subtree of species *i* by *E<sub>i</sub>*. For each species, we assume that the branch lengths within the species follow an exponential distribution. We fit the between species edges, denoted by *E<sub>s</sub>*, to an exponential process as well. In both PTP and mPTP, we then want to find a delimitation that maximizes the likelihood of the partition of branch lengths.
+#Overview of Command-line Parameters
 
-## Single-rate Poisson tree process
-In the single-rate PTP model, all species share the same lambda. This means that every species evolved with the same rate.
-More formally, we want to maximize the likelihood
+Parameter                   | Explanation
+--------------------------- | -----------------------------------------------------------------------------------
+--ml                        | Maximum-likelihood heuristic.
+--multi                     | Use one lambda per coalescent (this is default).
+--single                    | Use one lambda for all coalescent.
+--pvalue REAL               | Set p-value for LRT (default: 0.001)
+--minbr REAL                | Set minimum branch length (default: 0.0001)
 
-![](https://raw.githubusercontent.com/xflouris/assets/master/mptp/images/likelihood/formula_PTP.png)
+# Command line examples
 
-### Likelihood-Ratio-Test
-In single-rate PTP, we compare the maximum likelihood delimitation obtaining by our heuristic to the null model. The null model is a delimitation that groups all tips of the tree into one single species. We perform a p-value test in order to decide whether to keep the null model or reject the null model and use the maximum likelihood delimitation instead.
+The following command will execute a simple ML species delimitation inference, assuming a single coalescent rate averaged over all species.
 
-## Multi-rate Poisson tree process
-In the mPTP model, each species has its own lambda. This means that each species evolved with a different rate. In this case, we want to maximize the likelihood
+```bash
+$ mptp --tree_file tree_filename --output_file output_filename --ml --single --minbr 0.0009330519
+```  
+Similarly, the following command will execute a simple ML species delimitation inference, assuming a different coalescent rate for each delimited species.
 
-![](https://raw.githubusercontent.com/xflouris/assets/master/mptp/images/likelihood/formula_mPTP.png)
+```bash
+$ mptp --tree_file tree_filename --output_file output_filename --mcmc 1000000 --multi --minbr 0.0009330519
+```
 
-### Multi-Model Comparison
-Since multi-rate mPTP compares models with a different number of parameters (as there is a separate lambda for each species), we cannot use the p-value test in mPTP. Instead, we use the Akaike Information Criterion to decide which number of species fits best to the given data (the tree). This approach avoids oversplitting the taxa into too many species.
-
-## Which Model should I use?
-The PTP model assumes that all species share the same rate of evolution. The mPTP (multiple Poisson-tree-processes) model is an improvement of the PTP model that assigns each species its own rate of coalescence. Empirically, we suggest you to use the newer mPTP method as it solves the problem of oversplitting into too many species (a problem that frequently occurs when using PTP) by applying multimodel comparison using the Akaike Information Criterion.
-
-
-## Usage
-You can specify which model you want to be optimized by specifying either `--single` for the PTP model or `--multi` for the mPTP model. By default, `--multi` will be used. If you want to use the single-rate PTP model, you can specify the p-value that will be used by the `--pvalue` command line option.
