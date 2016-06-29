@@ -1,15 +1,11 @@
 Welcome to the `mptp` wiki! You will find here more documentation material regarding `mptp`. Including theoretical background, use cases, option and output explanation. 
-
 ## [Theoretical aspects of PTP](https://github.com/Pas-Kapli/mptp/wiki/theoretical-aspects-ptp)
-
 ## [`mptp` command-line options reference](https://github.com/Pas-Kapli/mptp/wiki/mptp-command-line-options-reference)
-
 ## Beginner's guide to `mptp`
 * [Input data](https://github.com/Pas-Kapli/mptp/wiki/Input-data)
   * [Input tree](https://github.com/Pas-Kapli/mptp/wiki/Input-data/_edit#input-tree)
   * [Estimation of minimum branch length](https://github.com/Pas-Kapli/mptp/wiki/Input-data/_edit#estimation-of-minimum-branch-length)
   * [Outgroup](https://github.com/Pas-Kapli/mptp/wiki/Input-data/_edit#outgroup)
-
 * [Maximum likelihood delimitation](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation)
   * [Single-rate Poisson tree process](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#single-rate-poisson-tree-process)
     * [Likelihood ratio test](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#model-comparison)
