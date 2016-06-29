@@ -8,11 +8,11 @@ Parameter                   | Explanation
 `--mcmc_sample INT`         | Sample every INT iteration (default: 1000).
 `--mcmc_log`                | Log samples and create SVG plot of log-likelihoods.
 `--mcmc_burnin INT`         | Ignore all MCMC steps below threshold.
-`--mcmc_runs INT`           | Run multiple chains.
+`--mcmc_runs INT`           | Perform multiple MCMC runs.
 `--mcmc_credible`           | Specify the probability (0.0 to 1.0) for which to generate the credible interval i.e., the probability the true number of species will fall within the credible interval given the observed data. (default: 0.95)
-`--mcmc_startnull`          | Start each chain with the null model (one single species).
-`--mcmc_startrandom`        | Start each chain with a random delimitation.
-`--mcmc_startml`            | Start each chain with the delimitation obtained by the Maximum-likelihood heuristic.
+`--mcmc_startnull`          | Start each run with the null model (one single species).
+`--mcmc_startrandom`        | Start each run with a random delimitation.
+`--mcmc_startml`            | Start each run with the delimitation obtained by the Maximum-likelihood heuristic.
 
 # Command line examples
 
@@ -27,10 +27,10 @@ The `--mcmc_sample` option can be used for setting the frequency of the MCMC sam
 ```bash
 $ mptp --tree_file tree_filename --output_file output_filename --mcmc 1000000 --multi --minbr 0.0009330519 --mcmc_sample 100
 ```
-To assess convergence (see convergence), it is important to run at least two independent MCMC analyses. This can be done in one mptp execution with the command `--mcmc_chains` followed by the number of analysis you want to run. It is highly recommended to run at least two independent runs, as shown in the example below.
+To assess convergence (see convergence), it is important to run at least two independent MCMC analyses. This can be done in one mptp execution with the command `--mcmc_runs` followed by the number of analysis you want to run. It is highly recommended to run at least two independent runs, as shown in the example below.
 
 ```bash
-$ mptp --tree_file tree_filename --output_file output_filename --mcmc 1000000 --multi --minbr 0.0009330519 --mcmc_sample 100 --mcmc_chains 2
+$ mptp --tree_file tree_filename --output_file output_filename --mcmc 1000000 --multi --minbr 0.0009330519 --mcmc_sample 100 --mcmc_runs 2
 ```
 Another important point in assessing convergence is to use different starting delimitations for each MCMC run. By default, the starting point for each run is a randomly generated delimitation (`--mcmc_startrandom`). However a user may choose to start from the ML delimitation scheme (`--mcmc_startml`) or the null model, which assumes that all branch lengths fit a single exponential distribution. 
 
@@ -40,7 +40,7 @@ Another important point in assessing convergence is to use different starting de
 
 ## Average Support Values (ASV)
 
-mPTP prints an _Average Support Value_ (ASV) for each chain. This is useful to assess the congruence of support values with the ML delimitation. Assume we have obtained the ML delimitation below (left tree) and using MCMC we obtain the support values for each node _u_ shown in the right tree. Note that, the symbol S on the ML tree nodes indicuates that the particular node belongs to the between-species splitting process, while C indicates the node is part of the within-species splitting process.
+mPTP prints an _Average Support Value_ (ASV) for each run. This is useful to assess the congruence of support values with the ML delimitation. Assume we have obtained the ML delimitation below (left tree) and using MCMC we obtain the support values for each node _u_ shown in the right tree. Note that, the symbol S on the ML tree nodes indicuates that the particular node belongs to the between-species splitting process, while C indicates the node is part of the within-species splitting process.
 
 ![](https://raw.githubusercontent.com/xflouris/assets/master/mptp/images/asv/asv-trees.png)
 
@@ -60,13 +60,13 @@ indicating that there is a 86.4% congruence between the support values and the p
 
 In the end of an MCMC run the ASV will be printed in the end of the screen as follows:
 
-`ML average support based on chain 268791095 : 0.98683685575051938`
+`ML average support based on run with seed 268791095 : 0.98683685575051938`
 
 If more than one MCMC runs was ran (with --mcmc_runs > 1), the ASV for each of the runs will be printed in the screen:
 
-`ML average support based on chain 268791095 : 0.98683685575051938`
+`ML average support based on run with seed 268791095 : 0.98683685575051938`
 
-`ML average support based on chain 15357013 : 0.98533246567769028`
+`ML average support based on run with seed 15357013 : 0.98533246567769028`
 
 
 ## Average Standard Deviation of Delmitation Support Values (ASDDSV)
@@ -75,7 +75,7 @@ The ASDDSV is inspired by the standard deviation of split frequencies ([Ronquist
 
 In the end of the MCMC runs the ASDDSV will be printed at the end of the screen as follows:
 
-`Average standard deviation of support values among chains: 0.001385`
+`Average standard deviation of support values among runs: 0.001385`
 
 ## Credible interval
 
@@ -87,7 +87,7 @@ In the end of the MCMC runs the ASDDSV will be printed at the end of the screen 
 
 #Examples of Convergence
 
-The figure below shows a case of convergence of two chains that were ran for 10 million generations with a sampling frequency of 10000. 
+The figure below shows a case of convergence of two runs that were executed for 10 million generations with a sampling frequency of 10000. 
 
 ![convergence](https://raw.githubusercontent.com/xflouris/assets/master/mptp/images/convergence/convergence.png)
 
