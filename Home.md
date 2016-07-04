@@ -7,8 +7,8 @@ Welcome to the `mptp` wiki! You will find here more documentation material regar
   * [Estimation of minimum branch length](https://github.com/Pas-Kapli/mptp/wiki/Input-data/_edit#estimation-of-minimum-branch-length)
   * [Outgroup](https://github.com/Pas-Kapli/mptp/wiki/Input-data/_edit#outgroup)
 * [Maximum likelihood delimitation](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation)
-  * [Overview of Command-line Parameters]
-  * [Command line examples]
+  * [Overview of Command-line Parameters](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#overview-of-command-line-parameters)
+  * [Command line examples](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#command-line-examples)
 * [Markov-Chain Monte-Carlo](https://github.com/Pas-Kapli/mptp/wiki/Species-delimitation-using-Markov-Chain-Monte-Carlo)
   * [Overview of Command-line Parameters](https://github.com/Pas-Kapli/mptp/wiki/Species-delimitation-using-Markov-Chain-Monte-Carlo#overview-of-command-line-parameters)
   * [Command line examples](https://github.com/Pas-Kapli/mptp/wiki/Species-delimitation-using-Markov-Chain-Monte-Carlo#command-line-examples)
