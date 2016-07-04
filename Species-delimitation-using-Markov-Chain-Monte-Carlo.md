@@ -32,11 +32,55 @@ To assess convergence (see convergence), it is important to run at least two ind
 ```bash
 $ mptp --tree_file tree_filename --output_file output_filename --mcmc 1000000 --multi --minbr 0.0009330519 --mcmc_sample 100 --mcmc_runs 2
 ```
-Another important point in assessing convergence is to use different starting delimitations for each MCMC run. By default, the starting point for each run is a randomly generated delimitation (`--mcmc_startrandom`). However a user may choose to start from the ML delimitation scheme (`--mcmc_startml`) or the null model, which assumes that all branch lengths fit a single exponential distribution. 
+It is also important in assessing convergence to use different starting delimitations for each MCMC run. By default, the starting point for each run is a randomly generated delimitation (`--mcmc_startrandom`). However a user may choose to start from the ML delimitation scheme (`--mcmc_startml`) or the null model, which assumes that all branch lengths fit a single exponential distribution. 
+
+#Output Files
+For a single mcmc run, four files will be created:
+
+1) **filename.run_seed.stats**: This file reports the frequency of all possible number of species for the input phylogeny (ie. 1 - *n*, where *n* is the number of tips in the phylogeny). 
+
+2) **filename.run_seed.svg**: This file corresponds to a graphical representation of the phylogenetic input tree. The support values for each node to be part of the speciation process is also provided in this file. The branches of the tree are colored with a gradient from black to red, scaled by the corresponding support values. If a branch is certainly part of the speciation process (i.e., the support value of its ascending node is 100%) it will be colored black and if branch is certainly part of the coalescence (i.e., the support value of its ascending node is 0) it is colored red. 
+
+3) **filename.run_seed.tree**. It contains the tree in format and the support values for the each node being part of the speciation process. 
+
+4) **filename.run_seed.txt**.  It contains information about the run and the ML delimitation similar to the [ML output](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#output-files). 
+
+If the `--mcmc_log` option is activated, two additional files will be generated:
+
+1) **filename.run_seed.log**, contains the likelihood values in a text format.
+
+2) **filename.run_seed.logl.svg**, plots the likelihood for every MCMC sample stored in memory (set by the `--mcmc_log` option).
+
+Finally, if multiple mcmc runs are executed (i.e., `--mcmc_runs` > 1), then all of the output files described above will be created for each of the independent runs. Two additional files will be created:
+
+1) **filename.run_seed.combined.svg**. A graphical representation of the phylogenetic input tree with the support values derived from all independent MCMC runs. 
+
+2) **filename.run_seed.combined.tree**. The phylogenetic input tree in newick format with the support values derived from all independent MCMC runs.
+
+All trees in newick format can be visualized with software like [figtree](http://tree.bio.ed.ac.uk/software/figtree/) or [icytree](http://tgvaughan.github.io/icytree/icytree.html)
+
+All svg files can be visualized with any vector graphics editor (e.g. [Inkscape](https://en.wikipedia.org/wiki/Inkscape)) or web browser.
+
+#Convergence
+
+The visual inspection of the combined likelihood plot (filename.run_seed.combined.svg), provides a good impression on whether there was convergence of the different runs to the same likelihood.
+ 
+The plot below shows a case of convergence of two runs that were executed for 10 million generations with a sampling frequency of 10000. 
+
+![convergence](https://raw.githubusercontent.com/xflouris/assets/master/mptp/images/convergence/convergence.png)
+
+In contrast, the following plot shows a clear case of non convergence of the two runs. 
+
+![](https://raw.githubusercontent.com/xflouris/assets/master/mptp/images/convergence/non_convergence.png)
 
 # Support values and credible intervals
 
 ## Support values
+
+In the output files [REF] of an MCMC run the   
+
+
+Support values indicate the fraction of sampled delimitations in which a node was part of the speciation process.
 
 ## Average Support Values (ASV)
 
@@ -78,22 +122,3 @@ In the end of the MCMC runs the ASDDSV will be printed at the end of the screen 
 `Average standard deviation of support values among runs: 0.001385`
 
 ## Credible interval
-
-
-
-#Output Files
-
-
-
-#Examples of Convergence
-
-The figure below shows a case of convergence of two runs that were executed for 10 million generations with a sampling frequency of 10000. 
-
-![convergence](https://raw.githubusercontent.com/xflouris/assets/master/mptp/images/convergence/convergence.png)
-
-![](https://raw.githubusercontent.com/xflouris/assets/master/mptp/images/convergence/non_convergence.png)
-
-
-
-
-
