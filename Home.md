@@ -9,6 +9,7 @@ Welcome to the `mptp` wiki! You will find here more documentation material regar
 * [Maximum likelihood delimitation](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation)
   * [Overview of Command-line Parameters](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#overview-of-command-line-parameters)
   * [Command line examples](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#command-line-examples)
+  * [Output files](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#output-files)
 * [Markov-Chain Monte-Carlo](https://github.com/Pas-Kapli/mptp/wiki/Species-delimitation-using-Markov-Chain-Monte-Carlo)
   * [Overview of Command-line Parameters](https://github.com/Pas-Kapli/mptp/wiki/Species-delimitation-using-Markov-Chain-Monte-Carlo#overview-of-command-line-parameters)
   * [Command line examples](https://github.com/Pas-Kapli/mptp/wiki/Species-delimitation-using-Markov-Chain-Monte-Carlo#command-line-examples)
