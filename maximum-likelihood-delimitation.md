@@ -58,4 +58,4 @@ Sequence12
 
 The second output file **output_filename.svg** is a vector graphic of the phylogenetic tree that can be viewed with a browser (firefox, chrome etc) or any vector graphic software (Inkscape, Corel Draw etc.)..The ML delimitation scheme is illustrated in the graphic; with black are illustrated the branches of the speciation process and with red the branches of the coalescent process.
 
-[Example file for the output_filename.svg](https://raw.githubusercontent.com/xflouris/assets/master/mptp/wiki/mlexample/mptp_ml_example.svg)
+[Example file for the output_filename.svg](https://cdn.rawgit.com/xflouris/assets/master/mptp/wiki/mlexample/mptp_ml_example.svg)
