@@ -1,8 +1,8 @@
 [Home](https://github.com/Pas-Kapli/mptp/wiki)
 
-[Theoretical aspects of (m)ptp](https://github.com/Pas-Kapli/mptp/wiki#theoretical-aspects-of-ptp)
+[Theoretical aspects of (m)ptp](https://github.com/Pas-Kapli/mptp/wiki/Theoretical-aspects-ptp)
 
-[Command line options](https://github.com/Pas-Kapli/mptp/wiki#mptp-command-line-options-reference)
+[Command line options](https://github.com/Pas-Kapli/mptp/wiki/mptp-command-line-options)
 
 [Input Data](https://github.com/Pas-Kapli/mptp/wiki/Input-data)
 
