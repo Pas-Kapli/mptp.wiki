@@ -3,9 +3,9 @@ Welcome to the `mptp` wiki! You will find here more documentation material regar
 ## [`mptp` command-line options reference](https://github.com/Pas-Kapli/mptp/wiki/mptp-command-line-options-reference)
 ## Beginner's guide to `mptp`
 * [Input data](https://github.com/Pas-Kapli/mptp/wiki/Input-data)
-  * [Input tree](https://github.com/Pas-Kapli/mptp/wiki/Input-data/_edit#input-tree)
-  * [Estimation of minimum branch length](https://github.com/Pas-Kapli/mptp/wiki/Input-data/_edit#estimation-of-minimum-branch-length)
-  * [Outgroup](https://github.com/Pas-Kapli/mptp/wiki/Input-data/_edit#outgroup)
+  * [Input tree](https://github.com/Pas-Kapli/mptp/wiki/Input-data/input-tree)
+  * [Estimation of minimum branch length](https://github.com/Pas-Kapli/mptp/wiki/Input-data/estimation-of-minimum-branch-length)
+  * [Outgroup](https://github.com/Pas-Kapli/mptp/wiki/Input-data/outgroup)
 * [Maximum likelihood delimitation](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation)
   * [Overview of Command-line Parameters](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#overview-of-command-line-parameters)
   * [Command line examples](https://github.com/Pas-Kapli/mptp/wiki/maximum-likelihood-delimitation#command-line-examples)
