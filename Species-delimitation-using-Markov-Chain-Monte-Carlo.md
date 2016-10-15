@@ -84,7 +84,7 @@ Support values indicate the fraction of sampled delimitations in which a node wa
 
 ## Average Support Values (ASV)
 
-mPTP prints an _Average Support Value_ (ASV) for each run. This is useful to assess the congruence of support values with the ML delimitation. Assume we have obtained the ML delimitation below (left tree) and using MCMC we obtain the support values for each node _u_ shown in the right tree. Note that, the symbol S on the ML tree nodes indicuates that the particular node belongs to the between-species splitting process, while C indicates the node is part of the within-species splitting process.
+mPTP prints an _Average Support Value_ (ASV) for each run. This is useful to assess the congruence of support values with the ML delimitation. Assume we have obtained the ML delimitation below (left tree) and using MCMC we obtain the support values for each node _u_ shown in the right tree. Note that, the symbol S on the ML tree nodes indicates that the particular node belongs to the between-species splitting process, while C indicates the node is part of the within-species splitting process.
 
 ![](https://raw.githubusercontent.com/xflouris/assets/master/mptp/images/asv/asv-trees.png)
 
