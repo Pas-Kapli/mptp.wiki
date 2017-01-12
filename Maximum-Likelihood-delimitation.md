@@ -26,7 +26,7 @@ $ mptp --tree_file tree_filename --output_file output_filename --mcmc 1000000 --
 The execution of either of the above commands will create two output files. The **output_filename.txt** contains information about the run: 
 
 ```
-Command: mptp --tree_file RAxML_bestTree.Anolis --output_file test --ml --multi --minbr 0.0014909129 
+Command: mptp --tree_file RAxML_bestTree.filename --output_file test --ml --multi --minbr 0.0014909129 
 Number of edges greater than minimum branch length: 234 / 364
 Null-model score: 566.622329
 Best score for multi coalescent rate: 566.622329
