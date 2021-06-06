@@ -16,6 +16,7 @@ Parameter                   | Explanation
 
 # Command line examples
 
+
 The following command-line would execute a single MCMC analysis with 1 million steps and the mPTP :
 
 ```bash
@@ -34,7 +35,7 @@ $ mptp --tree_file tree_filename --output_file output_filename --mcmc 1000000 --
 ```
 It is also important in assessing convergence to use different starting delimitations for each MCMC run. By default, the starting point for each run is a randomly generated delimitation (`--mcmc_startrandom`). However a user may choose to start from the ML delimitation scheme (`--mcmc_startml`) or the null model, which assumes that all branch lengths fit a single exponential distribution. 
 
-#Output Files
+# Output Files
 For a single mcmc run, four files will be created:
 
 1) **filename.run_seed.stats**: This file reports the frequency of all possible number of species for the input phylogeny (ie. 1 - *n*, where *n* is the number of tips in the phylogeny). 
@@ -61,7 +62,7 @@ All trees in newick format can be visualized with software like [figtree](http:/
 
 All svg files can be visualized with any vector graphics editor (e.g. [Inkscape](https://en.wikipedia.org/wiki/Inkscape)) or web browser.
 
-#Convergence
+# Convergence
 
 The visual inspection of the combined likelihood plot (filename.run_seed.combined.svg), provides a good impression on whether there was convergence of the different runs to the same likelihood.
  
@@ -120,5 +121,3 @@ The ASDDSV is inspired by the standard deviation of split frequencies ([Ronquist
 In the end of the MCMC runs the ASDDSV will be printed at the end of the screen as follows:
 
 `Average standard deviation of support values among runs: 0.001385`
-
-## Credible interval
