@@ -57,7 +57,7 @@ Finally, if multiple mcmc runs are executed (i.e., `--mcmc_runs` > 1), then all 
 
 2) **filename.run_seed.combined.tree**. The phylogenetic input tree in newick format with the support values derived from all independent MCMC runs.
 
-All trees in newick format can be visualized with software like [figtree](http://tree.bio.ed.ac.uk/software/figtree/) or [icytree](http://tgvaughan.github.io/icytree/icytree.html)
+All trees in newick format can be visualized with software like [figtree](http://tree.bio.ed.ac.uk/software/figtree/) or [icytree](https://icytree.org/)
 
 All svg files can be visualized with any vector graphics editor (e.g. [Inkscape](https://en.wikipedia.org/wiki/Inkscape)) or web browser.
 
