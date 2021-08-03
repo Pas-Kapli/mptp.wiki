@@ -1,4 +1,4 @@
-# Data
+# Dataset
 
 We will use a dataset of sequences for the lizard genus **_Gallotia_**, an endemic genus to Canary islands.
 
