@@ -20,3 +20,4 @@ Welcome to the `mptp` wiki! You will find here more documentation material regar
      * [Average Standard Deviation of Delmitation Support Values (ASDDSV)](https://github.com/Pas-Kapli/mptp/wiki/Species-delimitation-using-Markov-Chain-Monte-Carlo#average-standard-deviation-of-delmitation-support-values-asddsv)
      * [Credible Intervals](https://github.com/Pas-Kapli/mptp/wiki/Species-delimitation-using-Markov-Chain-Monte-Carlo#average-standard-deviation-of-delmitation-support-values-asddsv)
   * [Examples of convergence](https://github.com/Pas-Kapli/mptp/wiki/Species-delimitation-using-Markov-Chain-Monte-Carlo#convergence)
+## [(m)PTP Tutorial](https://github.com/Pas-Kapli/mptp/wiki/(m)PTP-Tutorial)
