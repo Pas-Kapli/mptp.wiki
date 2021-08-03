@@ -73,14 +73,16 @@ Score Null Model: 288.688182
 Best score for multi coalescent rate: 433.009373
 Writing delimitation file MCMC_multi.txt ...
 Number of delimited species: 11
-ML average support based on run with seed 249139162 : 0.92526825665315005
+ML average support based on run with seed 249139162 : 0.92526825665315005 
 ML average support based on run with seed 1621067196 : 0.92528495087590468
 Average standard deviation of support values among runs: 0.000037
 Creating tree with combined support values in MCMC_multi.1628014904.combined.tree ...
 Creating SVG delimitation file MCMC_multi.1628014904.svg ...
 Done...
 ```
-Several files are saved in our working directory (for each of the independent runs and for their combined results). Among them it is worth inspecting the svg file with the combined support values for the delimited clusters [MCMC_multi.1628014904.combined.svg](https://raw.githubusercontent.com/Pas-Kapli/assets/master/mptp_demo/mptp/MCMC_multi.1628014904.combined.svg) and the combined trace file with the sampled likelihood values [log file](https://raw.githubusercontent.com/Pas-Kapli/assets/master/mptp_demo/mptp/MCMC_multi.1628014904.logl.svg) for identifying convergence problems.
+Both MCMC runs strongly support the ML delimitation (>92%) ([how this is calculated?](https://github.com/Pas-Kapli/mptp/wiki/Species-delimitation-using-Markov-Chain-Monte-Carlo#average-support-values-asv)). And they are very similar to each other ([Standard deviation of support values](https://github.com/Pas-Kapli/mptp/wiki/Species-delimitation-using-Markov-Chain-Monte-Carlo#average-standard-deviation-of-delmitation-support-values-asddsv) among runs 0.000037).
+
+Several files are saved in our working directory (for each of the independent runs and for their combined results). Among them it is worth inspecting the svg file with the combined support values for the delimited clusters [MCMC_multi.1628014904.combined.svg](https://raw.githubusercontent.com/Pas-Kapli/assets/master/mptp_demo/mptp/MCMC_multi.1628014904.combined.svg) and the combined trace file with the sampled likelihood values [log file](https://raw.githubusercontent.com/Pas-Kapli/assets/master/mptp_demo/mptp/MCMC_multi.1628014904.logl.svg) for identifying convergence problems ([see here for what you might observe](https://github.com/Pas-Kapli/mptp/wiki/Species-delimitation-using-Markov-Chain-Monte-Carlo#convergence)).
 
 ## Delimitation under the single threshold PTP
 We get out of the `mptp` directory and create a new one for the single threshold delimitation and then we run the delimitation:
