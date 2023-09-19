@@ -24,7 +24,7 @@ raxml-ng -model partitions.txt -msa Gallotia.fasta --outgroup Lacerta_lepida
 ```
 we can visualise our tree with a treeviewer (e.g. [seaview](http://pbil.univ-lyon1.fr/software/seaview3))
 ```
-seaview Gallotia_align.fasta.raxml.bestTree
+seaview Gallotia.fasta.raxml.bestTree
 ```
 we create a folder for the output of raxml and move everything in there:
 ```
@@ -38,7 +38,7 @@ First, we create a folder and then we identify the "minbr"
 ```
 mkdir mptp
 cd mptp
-mptp --minbr_auto ../Gallotia_align.fasta --tree_file ../RAxML/Gallotia.fasta.raxml.bestTree --output_file minbr
+mptp --minbr_auto ../Gallotia.fasta --tree_file ../RAxML/Gallotia.fasta.raxml.bestTree --output_file minbr
 ```
 The output of this command will look like the following:
 ```
