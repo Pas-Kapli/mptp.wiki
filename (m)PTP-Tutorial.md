@@ -7,20 +7,20 @@ We will use a dataset of sequences for the lizard genus **_Gallotia_**, an endem
 
 The dataset was originally published by [Cox et al., 2010](https://www.sciencedirect.com/science/article/pii/S1055790310001181?casa_token=XMR4tx0_BdcAAAAA:ZseE-zLyuOhXo5iUm5UilU0oefzYKWK-XHx_Xt2mSgVty8kf-lrSab5PnKa7nEckXrI9dMdJ) and it includes three mitochondrial genes COI, 12S and 16S, that have been sequenced for 65 samples. The samples correspond to 7 _Gallotia_ species and 3 outgroup species (_Psammodromus algirus_, _Psammodromus blanci_ and _Lacerta lepida_). 
 
-The alignment can be found [here](https://raw.githubusercontent.com/Pas-Kapli/assets/master/mptp_demo/Gallotia_align.fasta) and the partitioning of the sequences [here](https://raw.githubusercontent.com/Pas-Kapli/assets/master/mptp_demo/partitions.txt)
+The alignment can be found [here](https://raw.githubusercontent.com/Pas-Kapli/assets/master/mptp_demo/Gallotia.fasta) and the partitioning of the sequences [here](https://raw.githubusercontent.com/Pas-Kapli/assets/master/mptp_demo/partitions.txt)
 
 We create a folder in our computer and store the alignment and partition file in there
 ```
 mkdir mptp_demo
 cd mptp_demo
-wget https://raw.githubusercontent.com/Pas-Kapli/assets/master/mptp_demo/Gallotia_align.fasta
+wget https://raw.githubusercontent.com/Pas-Kapli/assets/master/mptp_demo/Gallotia.fasta
 wget https://raw.githubusercontent.com/Pas-Kapli/assets/master/mptp_demo/partitions.txt
 ```
 
 # Phylogenetic inference
 We can now infer the tree that we will use as input for (m)PTP. We need a rooted phylogeny for (m)PTP, and we can already do that with raxml:
 ```
-raxml-ng -model partitions.txt -msa Gallotia_align.fasta --outgroup Lacerta_lepida
+raxml-ng -model partitions.txt -msa Gallotia.fasta --outgroup Lacerta_lepida
 ```
 we can visualise our tree with a treeviewer (e.g. [seaview](http://pbil.univ-lyon1.fr/software/seaview3))
 ```
@@ -38,7 +38,7 @@ First, we create a folder and then we identify the "minbr"
 ```
 mkdir mptp
 cd mptp
-mptp --minbr_auto ../Gallotia_align.fasta --tree_file ../RAxML/Gallotia_align.fasta.raxml.bestTree --output_file minbr
+mptp --minbr_auto ../Gallotia_align.fasta --tree_file ../RAxML/Gallotia.fasta.raxml.bestTree --output_file minbr
 ```
 The output of this command will look like the following:
 ```
@@ -47,7 +47,7 @@ https://github.com/Pas-Kapli/mptp
 
 Parsing tree file...
 Loaded rooted tree...
-Parsing FASTA file ../Gallotia_align.fasta...
+Parsing FASTA file ../Gallotia.fasta...
 Computing all pairwise p-distances ...
 Minimum branch length (--minbr) should be set to 0.0005270000
 ```
@@ -55,14 +55,14 @@ We copy the minbr value
 
 ## Delimitation under the multi-threshold PTP
 ```  
-mptp --ml --multi --minbr 0.0005270000 --tree_file ../RAxML/Gallotia_align.fasta.raxml.bestTree --output_file multi
+mptp --ml --multi --minbr 0.0005270000 --tree_file ../RAxML/Gallotia.fasta.raxml.bestTree --output_file multi
 ```
 This will return two output files: 1) a text file with the command and the delimited cluster [multi.txt](https://raw.githubusercontent.com/Pas-Kapli/assets/master/mptp_demo/mptp/multi.txt), and 2) an svg file ([multi.svg](https://raw.githubusercontent.com/Pas-Kapli/assets/master/mptp_demo/mptp/multi.svg)) that displays the delimitation on a tree.
 
 ## MCMC sampling for the multi-threshold PTP
 Besides the ML delimitation, we also want to know the statistical significance for that result. In this context we run two independent MCMC samplings (`--mcmc_runs 2`) as follows:
 ```
-mptp --mcmc 1000000 --mcmc_sample 1000 --mcmc_log 1000 --mcmc_runs 2 --multi --minbr 0.0005270000 --tree_file ../RAxML/Gallotia_align.fasta.raxml.bestTree --output_file MCMC_multi
+mptp --mcmc 1000000 --mcmc_sample 1000 --mcmc_log 1000 --mcmc_runs 2 --multi --minbr 0.0005270000 --tree_file ../RAxML/Gallotia.fasta.raxml.bestTree --output_file MCMC_multi
 ```
 At the bottom of the screen we will see this:
 ```
@@ -90,14 +90,14 @@ We get out of the `mptp` directory and create a new one for the single threshold
 cd ../
 mkdir ptp
 cd ptp 
-mptp --ml --single --minbr 0.0005270000 --tree_file ../RAxML/Gallotia_align.fasta.raxml.bestTree --output_file single
+mptp --ml --single --minbr 0.0005270000 --tree_file ../RAxML/Gallotia.fasta.raxml.bestTree --output_file single
 ```
 As before we will get two output files: 1) a text file with the command and the delimited clusters [single.txt](https://raw.githubusercontent.com/Pas-Kapli/assets/master/mptp_demo/ptp/single.txt), and 2) an svg file ([single.svg](https://raw.githubusercontent.com/Pas-Kapli/assets/master/mptp_demo/ptp/single.svg)) that displays the delimitation on a tree.
 
 ## MCMC sampling for the single-threshold PTP
 We also estimate the support values with two MCMC runs as before:
 ```
-mptp --mcmc 1000000 --mcmc_sample 1000 --mcmc_log 1000 --mcmc_runs 2 --single --minbr 0.0005270000 --tree_file ../RAxML/Gallotia_align.fasta.raxml.bestTree --output_file MCMC_single
+mptp --mcmc 1000000 --mcmc_sample 1000 --mcmc_log 1000 --mcmc_runs 2 --single --minbr 0.0005270000 --tree_file ../RAxML/Gallotia.fasta.raxml.bestTree --output_file MCMC_single
 ```
 Again several files are created among which we can inspect the support values [MCMC_single.1628014932.combined.svg](https://raw.githubusercontent.com/Pas-Kapli/assets/master/mptp_demo/ptp/MCMC_single.1628014932.combined.svg) and the combined trace file with the sampled likelihood values [log file](https://raw.githubusercontent.com/Pas-Kapli/assets/master/mptp_demo/ptp/MCMC_single.1628014932.logl.svg) for identifying convergence problems.
 
