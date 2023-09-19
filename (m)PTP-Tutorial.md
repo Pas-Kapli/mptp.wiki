@@ -88,6 +88,7 @@ Several files are saved in our working directory (for each of the independent ru
 We get out of the `mptp` directory and create a new one for the single threshold delimitation and then we run the delimitation:
 ```
 cd ../
+mkdir ptp
 cd ptp 
 mptp --ml --single --minbr 0.0005270000 --tree_file ../RAxML/Gallotia_align.fasta.raxml.bestTree --output_file single
 ```
